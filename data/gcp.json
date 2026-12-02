@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "gcp",
-  "generated": "2026-10-08T18:57:52Z",
+  "generated": "2026-12-02T03:21:31Z",
   "images": [
     {
       "version": "8.1.0",
@@ -2567,6 +2567,21 @@
       "eol_extended_date": "2029-08-28",
       "cpu": "flex",
       "image_name": "vmseries-flex-byol-1217"
+    },
+    {
+      "version": "12.1.7-h11",
+      "major": 12,
+      "minor": 1,
+      "patch": 7,
+      "hotfix": 11,
+      "train": "12.1",
+      "product": "vm-series",
+      "licence": "byol",
+      "eol": false,
+      "eol_date": "2028-08-28",
+      "eol_extended_date": "2029-08-28",
+      "cpu": "flex",
+      "image_name": "vmseries-flex-byol-1217h11"
     },
     {
       "version": "12.1.7-h6",

@@ -58,6 +58,7 @@ Image names pack the version with no separators: `10.2.0` is `1020`, and a hotfi
 | 12.1.6 | `vmseries-flex-byol-1216` |
 | 12.1.7 | `vmseries-flex-byol-1217` |
 | 12.1.7-h6 | `vmseries-flex-byol-1217h6` |
+| 12.1.7-h11 | `vmseries-flex-byol-1217h11` |
 | 12.1.9 | `vmseries-flex-byol-1219` |
 | 12.2.3 | `vmseries-flex-byol-1223` |
 
