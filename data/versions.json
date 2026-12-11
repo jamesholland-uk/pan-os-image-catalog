@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-11T09:04:11Z",
+  "generated": "2026-12-11T15:35:58Z",
   "images": [
     {
       "provider": "aws",
@@ -10186,6 +10186,22 @@
     },
     {
       "provider": "gcp",
+      "version": "12.1.11",
+      "major": 12,
+      "minor": 1,
+      "patch": 11,
+      "hotfix": null,
+      "train": "12.1",
+      "product": "vm-series",
+      "licence": "bundle1",
+      "eol": false,
+      "eol_date": "2028-08-28",
+      "eol_extended_date": "2029-08-28",
+      "cpu": "flex",
+      "image_name": "vmseries-flex-bundle1-12111"
+    },
+    {
+      "provider": "gcp",
       "version": "12.1.4",
       "major": 12,
       "minor": 1,
@@ -10858,6 +10874,22 @@
     },
     {
       "provider": "gcp",
+      "version": "12.1.11",
+      "major": 12,
+      "minor": 1,
+      "patch": 11,
+      "hotfix": null,
+      "train": "12.1",
+      "product": "vm-series",
+      "licence": "bundle2",
+      "eol": false,
+      "eol_date": "2028-08-28",
+      "eol_extended_date": "2029-08-28",
+      "cpu": "flex",
+      "image_name": "vmseries-flex-bundle2-12111"
+    },
+    {
+      "provider": "gcp",
       "version": "12.1.4",
       "major": 12,
       "minor": 1,
@@ -11415,6 +11447,22 @@
       "eol_extended_date": "2027-08-31",
       "cpu": "flex",
       "image_name": "vmseries-flex-bundle3-1126"
+    },
+    {
+      "provider": "gcp",
+      "version": "12.1.11",
+      "major": 12,
+      "minor": 1,
+      "patch": 11,
+      "hotfix": null,
+      "train": "12.1",
+      "product": "vm-series",
+      "licence": "bundle3",
+      "eol": false,
+      "eol_date": "2028-08-28",
+      "eol_extended_date": "2029-08-28",
+      "cpu": "flex",
+      "image_name": "vmseries-flex-bundle3-12111"
     },
     {
       "provider": "gcp",

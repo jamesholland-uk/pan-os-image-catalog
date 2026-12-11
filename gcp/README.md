@@ -108,6 +108,7 @@ Image names pack the version with no separators: `10.2.0` is `1020`, and a hotfi
 | 12.1.5 | `vmseries-flex-bundle1-1215` |
 | 12.1.7 | `vmseries-flex-bundle1-1217` |
 | 12.1.9 | `vmseries-flex-bundle1-1219` |
+| 12.1.11 | `vmseries-flex-bundle1-12111` |
 | 12.2.3 | `vmseries-flex-bundle1-1223` |
 
 ### PAYG Bundle 2
@@ -155,6 +156,7 @@ Image names pack the version with no separators: `10.2.0` is `1020`, and a hotfi
 | 12.1.5 | `vmseries-flex-bundle2-1215` |
 | 12.1.7 | `vmseries-flex-bundle2-1217` |
 | 12.1.9 | `vmseries-flex-bundle2-1219` |
+| 12.1.11 | `vmseries-flex-bundle2-12111` |
 | 12.2.3 | `vmseries-flex-bundle2-1223` |
 
 ### PAYG Bundle 3
@@ -194,6 +196,7 @@ Image names pack the version with no separators: `10.2.0` is `1020`, and a hotfi
 | 12.1.5 | `vmseries-flex-bundle3-1215` |
 | 12.1.7 | `vmseries-flex-bundle3-1217` |
 | 12.1.9 | `vmseries-flex-bundle3-1219` |
+| 12.1.11 | `vmseries-flex-bundle3-12111` |
 
 ## Fixed CPU
 
