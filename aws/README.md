@@ -14,6 +14,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 - [11.1.6-h35](byol/11.1.6-h35.md) - 31 regions
 - [11.1.6-h39](byol/11.1.6-h39.md) - 31 regions
 - [11.1.6-h40](byol/11.1.6-h40.md) - 31 regions
+- [11.1.6-h41](byol/11.1.6-h41.md) - 31 regions
 - [11.1.10-h22](byol/11.1.10-h22.md) - 31 regions
 - [11.1.10-h25](byol/11.1.10-h25.md) - 31 regions
 - [11.1.10-h36](byol/11.1.10-h36.md) - 31 regions
@@ -40,6 +41,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 
 ### PAYG Bundle 1
 
+- [11.1.6-h41](bundle1/11.1.6-h41.md) - 30 regions
 - [11.1.10-h25](bundle1/11.1.10-h25.md) - 30 regions
 - [11.1.13-h5](bundle1/11.1.13-h5.md) - 30 regions
 - [11.1.13-h16](bundle1/11.1.13-h16.md) - 30 regions
@@ -115,4 +117,5 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 No AMI IDs are collected for the regions below, because the AWS account behind this project has not enabled them yet (new regions are enabled automatically, which can take a few hours) or could not reach them on this run. This is a limit of the account doing the querying, not a statement that Palo Alto Networks does not publish there.
 
 - `me-south-1`
+- `sa-west-1`
 
