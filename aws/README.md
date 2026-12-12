@@ -1,7 +1,7 @@
 
 # AWS
 
-AMI IDs are region-specific. Each version below links to its IDs across the 33 regions this project covers.
+AMI IDs are region-specific. Each version below links to its IDs across the 34 regions this project covers.
 
 > Versions marked **(EOL)** are past Palo Alto Networks' published end-of-standard-support date for that release train and should not be used for new deployments. Where extended support is still running, the date is given. Trains with no published date are left unmarked. See the [end-of-life summary](https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary) for the authoritative list and the conditions attached to extended support.
 
@@ -36,6 +36,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 - [12.1.7-h6](byol/12.1.7-h6.md) - 31 regions
 - [12.1.7-h11](byol/12.1.7-h11.md) - 31 regions
 - [12.1.9](byol/12.1.9.md) - 31 regions
+- [12.1.11](byol/12.1.11.md) - 31 regions
 - [12.2.3](byol/12.2.3.md) - 31 regions
 - [12.2.4-h1](byol/12.2.4-h1.md) - 31 regions
 
@@ -52,6 +53,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 - [11.2.16-h1](bundle1/11.2.16-h1.md) - 30 regions
 - [12.1.7](bundle1/12.1.7.md) - 30 regions
 - [12.1.9](bundle1/12.1.9.md) - 30 regions
+- [12.1.11](bundle1/12.1.11.md) - 30 regions
 
 ### PAYG Bundle 2
 
@@ -68,6 +70,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 - [11.2.16-h1](bundle2/11.2.16-h1.md) - 30 regions
 - [12.1.7](bundle2/12.1.7.md) - 30 regions
 - [12.1.9](bundle2/12.1.9.md) - 30 regions
+- [12.1.11](bundle2/12.1.11.md) - 30 regions
 
 ### PAYG Advanced Security (Bundle 3)
 
@@ -80,7 +83,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 ### Prisma AIRS (AI Runtime Security) BYOL
 
 - [11.1.6-h40](airs/11.1.6-h40.md) - 30 regions
-- [11.1.10-h36](airs/11.1.10-h36.md) - 30 regions
+- [11.1.10-h36](airs/11.1.10-h36.md) - 31 regions
 - [11.1.13-h16](airs/11.1.13-h16.md) - 30 regions
 - [11.2.4-h5](airs/11.2.4-h5.md) - 14 regions
 - [11.2.5-h1](airs/11.2.5-h1.md) - 16 regions
@@ -88,7 +91,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 - [11.2.12](airs/11.2.12.md) - 30 regions
 - [11.2.15](airs/11.2.15.md) - 30 regions
 - [11.2.16](airs/11.2.16.md) - 30 regions
-- [11.2.16-h1](airs/11.2.16-h1.md) - 30 regions
+- [11.2.16-h1](airs/11.2.16-h1.md) - 31 regions
 - [12.1.7](airs/12.1.7.md) - 30 regions
 - [12.1.7-h6](airs/12.1.7-h6.md) - 30 regions
 - [12.1.9](airs/12.1.9.md) - 30 regions
@@ -117,5 +120,4 @@ AMI IDs are region-specific. Each version below links to its IDs across the 33 r
 No AMI IDs are collected for the regions below, because the AWS account behind this project has not enabled them yet (new regions are enabled automatically, which can take a few hours) or could not reach them on this run. This is a limit of the account doing the querying, not a statement that Palo Alto Networks does not publish there.
 
 - `me-south-1`
-- `sa-west-1`
 
