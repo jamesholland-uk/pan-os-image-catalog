@@ -38,6 +38,7 @@ AMI IDs are region-specific. Each version below links to its IDs across the 34 r
 - [12.1.7-h11](byol/12.1.7-h11.md) - 31 regions
 - [12.1.9](byol/12.1.9.md) - 31 regions
 - [12.1.11](byol/12.1.11.md) - 31 regions
+- [12.1.11-h2](byol/12.1.11-h2.md) - 31 regions
 - [12.2.3](byol/12.2.3.md) - 31 regions
 - [12.2.4-h1](byol/12.2.4-h1.md) - 31 regions
 

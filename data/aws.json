@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "aws",
-  "generated": "2026-12-22T13:47:36Z",
+  "generated": "2026-12-22T22:54:24Z",
   "images": [
     {
       "version": "11.1.6-h40",
@@ -4158,6 +4158,53 @@
         "us-east-2": "ami-0e5f111aae05f2718",
         "us-west-1": "ami-0357849e95107ef98",
         "us-west-2": "ami-0d30c57106ce01d4a"
+      }
+    },
+    {
+      "version": "12.1.11-h2",
+      "major": 12,
+      "minor": 1,
+      "patch": 11,
+      "hotfix": 2,
+      "train": "12.1",
+      "product": "vm-series",
+      "licence": "byol",
+      "eol": false,
+      "eol_date": "2028-08-28",
+      "eol_extended_date": "2029-08-28",
+      "product_code": "6njl1pau431dv1qxipg63mvah",
+      "amis": {
+        "af-south-1": "ami-068dad62d8287be9f",
+        "ap-east-1": "ami-014abc1d28f880e5a",
+        "ap-east-2": "ami-06fc420cdbc68efbe",
+        "ap-northeast-1": "ami-0e00c6d0a63117985",
+        "ap-northeast-2": "ami-0f0738733a1e941ac",
+        "ap-northeast-3": "ami-01c924f8e649f09cf",
+        "ap-south-1": "ami-0539314b4bbfaddf6",
+        "ap-south-2": "ami-039b8c22529682fab",
+        "ap-southeast-1": "ami-04669bac11dcc1510",
+        "ap-southeast-2": "ami-06d12bdea5a6c741e",
+        "ap-southeast-3": "ami-0238eeb1bad9e788b",
+        "ap-southeast-4": "ami-0ccff5997b7b5b463",
+        "ap-southeast-5": "ami-071b8fc01b8a9e90d",
+        "ap-southeast-7": "ami-06176471216199a84",
+        "ca-central-1": "ami-09cdab85d9144a109",
+        "ca-west-1": "ami-0fa773f0fcdd848ce",
+        "eu-central-1": "ami-03c220b01538455e2",
+        "eu-central-2": "ami-0cb609463f76dd385",
+        "eu-north-1": "ami-07cfa1d063cced705",
+        "eu-south-1": "ami-02f40c8eb571357eb",
+        "eu-south-2": "ami-0938f9a5eb4038d37",
+        "eu-west-1": "ami-0fcaf8831487f2feb",
+        "eu-west-2": "ami-071ce2fbf3509a9e5",
+        "eu-west-3": "ami-0bd65743d35301200",
+        "il-central-1": "ami-0afe09664ecf11c98",
+        "mx-central-1": "ami-03c068a5204e96a6f",
+        "sa-east-1": "ami-06b916c84143fd47d",
+        "us-east-1": "ami-0f0e16bead5e42e38",
+        "us-east-2": "ami-0211916d6dc019a6d",
+        "us-west-1": "ami-06afe59940173059e",
+        "us-west-2": "ami-086af2cebaaf20249"
       }
     },
     {
